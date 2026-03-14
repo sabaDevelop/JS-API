@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="assets/css/home.css">
+    <script src="https://kit.fontawesome.com/d8f4d11d85.js" crossorigin="anonymous"></script>
+    <title>Home</title>
+</head>
+<body>
+    <div class="header">
+        <div class="nav-box">
+            <div class="navigation">
+                <h1><a href="home.html"><img src="assets/img/logo4.png" alt=""></a></h1>
+                <div class="list">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Locations</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="basket.html">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="ics">
+                    <i class="fa-solid fa-bars" class="burg-menu"></i>
+                    <a href="basket.html"><i class="fa-solid fa-cart-arrow-down"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="main-title">
+            <h2><span class="title-org">Fresh</span> Food<br>For Your<br>Fresh <span class="title-org">Life</span></h2>
+            <button class="main-btn">Order Now</button>
+        </div>
+    </div>
+    <div class="content">
+        <h2 class="shp">Menu</h2>
+        <div class="main">
+            <div class="content-nav">
+                <div class="chs-category">
+                    <select id="category">
+                        <option value="" disabled selected>Choose Category</option>
+                    </select>
+                </div>
+                <div class="spic-catg">
+                    <select id="spiciness">
+                        <option value="" disabled selected>Choose Spiciness</option>
+                        <option value="0">Not Spicy</option>
+                        <option value="1">Low</option>
+                        <option value="2">Medium</option>
+                        <option value="3">Hot</option>
+                        <option value="4">Very Hot</option>
+                    </select>
+                </div>
+                <div class="veg-nut">
+                    <label>
+                        <input type="checkbox" id="vegetarian">
+                        Vegetarian
+                    </label>
+
+                    <label>
+                        <input type="checkbox" id="nuts">
+                        Nuts
+                    </label>
+                </div>
+                <div class="filter-btns">
+                    <button type="button" class="btn" onclick="applyFilters()">Filter</button>
+                    <button type="button" id="clearBtn" class="clear-filter" onclick="getData()" disabled>Clear</button>
+                </div>
+            </div>
+            <div id="foods">
+
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>© 2026 Fresh Food</p>
+
+        <div class="footer-icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>  
+    </footer>
+
+    <script src="assets/js/home.js"></script>
+</body>
+</html>
